@@ -57,7 +57,7 @@ document.addEventListener('DOMContentLoaded', () => {
       // ✅ MÉTODO CORRECTO DE DESCARGA
       const link = document.createElement('a');
       link.href = "files/app-debug.apk"; // Asegúrate que existe
-      link.download = "LUMEN.apk";
+      link.download = "https://drive.google.com/uc?export=download&id=1P6DaJzEIyrDm6cnpJISJwa8LrHQN7ytE";
       document.body.appendChild(link);
       link.click();
       document.body.removeChild(link);
